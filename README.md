@@ -101,7 +101,7 @@ ANIRUDHA(1)                                                        ANIRUDHA(1)
     alt="Anirudha's GitHub contribution streak"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api?username=anirudha-kh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true"
+    src="https://github-readme-stats.vercel.app/api?username=anirudha-kh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"
     height="165"
     alt="Anirudha's GitHub statistics"
   />
