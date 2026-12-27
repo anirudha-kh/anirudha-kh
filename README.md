@@ -96,7 +96,7 @@ ANIRUDHA(1)                                                        ANIRUDHA(1)
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=anirudha-kh&theme=tokyonight&hide_border=true&border_radius=10"
+    src="https://streak-stats.demolab.com?user=anirudha-kh&theme=tokyonight&hide_border=true&border_radius=10&mode=daily"
     height="165"
     alt="Anirudha's GitHub contribution streak"
   />
