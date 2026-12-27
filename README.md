@@ -101,7 +101,7 @@ ANIRUDHA(1)                                                        ANIRUDHA(1)
     alt="Anirudha's GitHub contribution streak"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api?username=anirudha-kh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"
+    src="./profile/stats.svg"
     height="165"
     alt="Anirudha's GitHub statistics"
   />
@@ -109,7 +109,7 @@ ANIRUDHA(1)                                                        ANIRUDHA(1)
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anirudha-kh&layout=compact&langs_count=8&hide_border=true&theme=tokyonight"
+    src="./profile/top-langs.svg"
     height="150"
     alt="Most used languages in Anirudha's public repositories"
   />
